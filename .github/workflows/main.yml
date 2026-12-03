@@ -1,0 +1,11 @@
+name: schedule_workflow
+on:
+  schedule:
+    - cron: "0 0 * * *"
+jobs:
+  run_seript:
+   runs-on: ubuntu-latest
+   steps:
+     - name: print message on time
+       run: echo "schedule workflow exequite"
+  
